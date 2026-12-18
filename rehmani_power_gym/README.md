@@ -82,3 +82,7 @@ rehmani_power_gym/
 `static-site` · `html-css-javascript` · `responsive-design` · `fitness-website` · `accessibility` · `sadiqabad`
 
 Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).
+
+## Build the local stylesheet
+
+With Node.js 20+ and npm, run `npm ci` and `npm run build:css`. The pinned Tailwind v4 CLI compiles `assets/tailwind.css` into checked-in `assets/site.css`. Deployed pages use only the compiled local CSS, no CDN.
