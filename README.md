@@ -11,7 +11,7 @@
 
 | Project | Purpose | Live preview |
 | --- | --- | --- |
-| Rehmani Power Gym | Six pages covering a fitness design concept, first-visit planning and directory contact. | [View website](https://516hackers.github.io/sports_websites/rehmani_power_gym/) |
+| Rehmani Power Gym | Seven pages covering a fitness design concept, first-visit planning and directory contact. | [View website](https://516hackers.github.io/sports_websites/rehmani_power_gym/) |
 
 ## Browse and preview
 
