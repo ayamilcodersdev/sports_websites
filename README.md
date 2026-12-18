@@ -1,2 +1,36 @@
-# sports_websites
-Independent sports and fitness website concepts, starting with Sadiqabad. Responsive HTML, CSS and JavaScript demos with source notes and clearly labeled unofficial previews.
+# Sports & Fitness website gallery
+
+![Static HTML](https://img.shields.io/badge/stack-HTML%2C%20CSS%2C%20JS-0552df?style=flat-square) ![Independent concepts](https://img.shields.io/badge/scope-portfolio%20demo-0f3cb0?style=flat-square)
+
+[Portfolio dashboard](https://516hackers.github.io/website_portfolio/) · [Category gallery](https://516hackers.github.io/sports_websites/) · [Project guide](./rehmani_power_gym/README.md)
+
+> [!NOTE]
+> An independent Ayamil Coders portfolio example. This is not the organization's official website.
+
+## Project index
+
+| Project | Purpose | Live preview |
+| --- | --- | --- |
+| Rehmani Power Gym | Six pages covering a fitness design concept, first-visit planning and directory contact. | [View website](https://516hackers.github.io/sports_websites/rehmani_power_gym/) |
+
+## Browse and preview
+
+1. Open the category gallery and choose **View website**.
+2. Navigate within the independent project using its own menu.
+3. For a local preview, serve this repository root with a static server, for example `python -m http.server 8000`, then open `http://localhost:8000/`.
+4. Read the project's README for its page map, source attribution, and limitations.
+
+## File map
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Searchable category gallery |
+| `assets/` | Local gallery CSS and JavaScript |
+| `rehmani_power_gym/` | Independent project site and source notes |
+| `.nojekyll` | Serves static files without Jekyll processing |
+
+## Hosting
+
+GitHub Pages target: `main`, repository root. Internal paths remain relative so the gallery works in its GitHub Pages subdirectory.
+
+Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).
