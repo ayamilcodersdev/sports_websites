@@ -2,7 +2,7 @@
 
 # Rehmani Power Gym · Sadiqabad
 
-**Unofficial fitness site concept · No dependencies · Six independent pages**
+**Unofficial fitness site concept · No dependencies · Seven independent pages**
 
 ![Static HTML](https://img.shields.io/badge/HTML-static-35413b)
 ![CSS](https://img.shields.io/badge/CSS-responsive-61742b)
@@ -28,6 +28,8 @@ The concept demonstrates how a neighborhood fitness business could make dependab
 | `directions.html` | See the listed address and open the named location on Waze. |
 | `contact.html` | Dial the public number and expand on-page FAQs. |
 
+| `visit-planner.html` | Work through seven practical steps for a prospective visit. |
+
 ## Run locally
 
 1. Download the project. Keep the HTML files and the `assets/` directory together.
@@ -48,6 +50,7 @@ rehmani_power_gym/
 ├── first-visit.html
 ├── directions.html
 ├── contact.html
+├── visit-planner.html
 ├── assets/
 │   ├── barbell.svg
 │   ├── site.css
@@ -69,7 +72,7 @@ rehmani_power_gym/
 - [Branches.pk](https://branches.pk/branch-detail/Gym-And-Fitness-Centers-Rehmani-Power-Gym-Sadiqabad) lists the public telephone and street area.
 - [Cybo](https://www.cybo.com/PK-biz/rehmani-power-gym) corroborates the telephone and street address.
 - [Waze](https://www.waze.com/live-map/directions/rehmani-power-gym-sadiqabad-sadq-aabad?to=place.w.45941019.459541262.14519166) provides the navigation destination.
-- Public listings have conflicting timing details, so hours are omitted. No verified logo, official media, current pricing, coach credentials, or exact capabilities are presented.
+- Public listings have conflicting timing details, so hours are omitted. No official logo with authorization for reuse was verified. No verified logo, official media, current pricing, coach credentials, or exact capabilities are presented.
 - A conspicuous banner and `noindex` directive are present across every demo page. The latter is not access control.
 
 </details>
