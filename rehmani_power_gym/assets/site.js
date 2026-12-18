@@ -9,6 +9,8 @@ if(menu&&nav&&closeButton){
   const close=(restore=true)=>{
     const wasOpen=nav.hasAttribute('data-open');
     nav.removeAttribute('data-open');
+    nav.removeAttribute('role');
+    nav.removeAttribute('aria-modal');
     menu.setAttribute('aria-expanded','false');
     menu.setAttribute('aria-label','Open navigation');
     document.body.classList.remove('menu-open');
@@ -20,6 +22,8 @@ if(menu&&nav&&closeButton){
     lastFocus=document.activeElement;
     nav.inert=false;
     nav.setAttribute('data-open','');
+    nav.setAttribute('role','dialog');
+    nav.setAttribute('aria-modal','true');
     menu.setAttribute('aria-expanded','true');
     menu.setAttribute('aria-label','Close navigation');
     document.body.classList.add('menu-open');
