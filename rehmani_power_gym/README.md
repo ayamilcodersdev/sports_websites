@@ -38,7 +38,7 @@ The concept demonstrates how a neighborhood fitness business could make dependab
    python3 -m http.server 8080
    ```
 3. Visit `http://localhost:8080/`. Click each nav link, then switch to a mobile-width window and try the menu.
-4. Open and close a Contact FAQ; try keyboard navigation and reduced motion in system settings.
+4. Scroll through the seven distinctly styled, full-width content sections on each page; then try keyboard navigation and reduced motion in system settings.
 
 ## File flow
 
@@ -63,7 +63,7 @@ rehmani_power_gym/
 - **Athletic palette:** graphite background, neutral service cards and acid-lime indicators.
 - **Original illustration:** self-contained SVG barbell, not a photo or a claimed gym logo.
 - **Screen sizes:** flexible grid falls back to an accessible single-column flow.
-- **Progressive enhancement:** FAQs work as native disclosure controls; the nav stays usable without JS; card animation stops for reduced-motion preferences.
+- **Progressive enhancement:** Common answers remain visible in section bands; the nav stays usable without JS; card animation stops for reduced-motion preferences.
 - **Privacy:** no web fonts, trackers, booking forms, or scripts from external services on any HTML page.
 
 <details>

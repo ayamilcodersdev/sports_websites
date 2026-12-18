@@ -5,4 +5,4 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.dataset
 nav.addEventListener('click',event=>{if(event.target.closest('a'))close()});}
 if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.animate([{opacity:.75,transform:'translateY(10px)'},{opacity:1,transform:'translateY(0)'}],{duration:400,easing:'ease-out'});observer.unobserve(entry.target)}}),{threshold:.18});
- document.querySelectorAll('.card').forEach(card=>observer.observe(card));}
+ document.querySelectorAll('.content-band').forEach(card=>observer.observe(card));}
