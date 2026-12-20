@@ -14,6 +14,7 @@
 | Project | Purpose | Live preview |
 | --- | --- | --- |
 | Rehmani Power Gym | Seven pages covering a fitness design concept, first-visit planning and directory contact. | [Preview Rehmani Power Gym](https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/) |
+| Body Studio | Neighborhood gym concept with a visitor checklist, routine guide, etiquette and source notes. | [Preview Body Studio](https://ayamilcodersdev.github.io/sports_websites/body_studio/) · [Project guide](./body_studio/README.md) |
 
 ## Browse and preview
 
@@ -29,6 +30,7 @@
 | `index.html` | Searchable category gallery |
 | `assets/` | Local gallery CSS and JavaScript |
 | `rehmani_power_gym/` | Independent project site and source notes |
+| `body_studio/` | Independent Body Studio gym concept and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
