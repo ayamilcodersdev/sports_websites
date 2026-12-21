@@ -1,6 +1,6 @@
 # Al Noor Gym · The Movement Edit
 
-Independent non-affiliated portfolio concept by Ayamil Coders. [Live path after publication](https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/).
+Independent non-affiliated portfolio concept by Ayamil Coders. [Live preview](https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/).
 
 ## Preview locally
 
