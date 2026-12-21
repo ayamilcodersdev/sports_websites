@@ -15,6 +15,7 @@
 | --- | --- | --- |
 | Rehmani Power Gym | Seven pages covering a fitness design concept, first-visit planning and directory contact. | [Preview Rehmani Power Gym](https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/) |
 | Body Studio | Neighborhood gym concept with a visitor checklist, routine guide, etiquette and source notes. | [Preview Body Studio](https://ayamilcodersdev.github.io/sports_websites/body_studio/) · [Project guide](./body_studio/README.md) |
+| Al Noor Gym | A movement journal for planning a first visit and observing shared training spaces. | [Open live website](https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/) |
 
 ## Browse and preview
 
