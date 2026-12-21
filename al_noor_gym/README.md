@@ -5,7 +5,7 @@ Independent non-affiliated portfolio concept by Ayamil Coders. [Live path after 
 ## Preview locally
 
 1. Serve the `sports_websites` repository root with `python -m http.server 8000`.
-2. Open `http://localhost:8000/al_noor_gym/`. The existing Body Studio stylesheet supplies compiled Tailwind utilities.
+2. Open `http://localhost:8000/al_noor_gym/`. The project stylesheet includes compiled Tailwind utilities.
 3. Browse Overview, First Visit, Rhythm, Etiquette, Notebook, Location and Sources. Each route has seven full-width chapters.
 4. At mobile size, use the Menu button, Tab and Escape. No JS leaves normal content and alternate navigation visible. Reduced motion removes art transitions.
 
