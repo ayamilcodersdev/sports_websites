@@ -17,7 +17,6 @@
 | Body Studio | Neighborhood gym concept with a visitor checklist, routine guide, etiquette and source notes. | [Preview Body Studio](https://ayamilcodersdev.github.io/sports_websites/body_studio/) · [Project guide](./body_studio/README.md) |
 | Al Noor Gym | A movement journal for planning a first visit and observing shared training spaces. | [Open live website](https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/) |
 | Body Holics Fitness Club | A movement manual for preparing a first visit and keeping a training journal. | [Open live website](https://ayamilcodersdev.github.io/sports_websites/body_holics_fitness_club/) |
-
 | Power Gym & Fitness Center | Seven-page editorial field guide for Azizabad, with visit preparation, source notes and a private interactive checklist. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/) · [Project guide](./power_gym_fitness_center/README.md) |
 
 ## Browse and preview
@@ -35,6 +34,7 @@
 | `assets/` | Local gallery CSS and JavaScript |
 | `rehmani_power_gym/` | Independent project site and source notes |
 | `body_studio/` | Independent Body Studio gym concept and source notes |
+| `power_gym_fitness_center/` | Power Gym's seven-page independent field guide and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
