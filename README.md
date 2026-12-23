@@ -18,6 +18,8 @@
 | Al Noor Gym | A movement journal for planning a first visit and observing shared training spaces. | [Open live website](https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/) |
 | Body Holics Fitness Club | A movement manual for preparing a first visit and keeping a training journal. | [Open live website](https://ayamilcodersdev.github.io/sports_websites/body_holics_fitness_club/) |
 
+| Power Gym & Fitness Center | Seven-page editorial field guide for Azizabad, with visit preparation, source notes and a private interactive checklist. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/) · [Project guide](./power_gym_fitness_center/README.md) |
+
 ## Browse and preview
 
 1. Open the category gallery and choose **View website**.
