@@ -19,6 +19,7 @@
 | Body Holics Fitness Club | A movement manual for preparing a first visit and keeping a training journal. | [Open live website](https://ayamilcodersdev.github.io/sports_websites/body_holics_fitness_club/) |
 | Power Gym & Fitness Center | Seven-page editorial field guide for Azizabad, with visit preparation, source notes and a private interactive checklist. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/) · [Project guide](./power_gym_fitness_center/README.md) |
 | Crossfit Gym & Slimming Centre | Span, a seven-page visitor orientation guide and local-only planning notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/crossfit_gym/) · [Project guide](./crossfit_gym/README.md) |
+| Jinnah Sports Complex | Touchline: historical cricket context, city orientation, visit enquiry guide and private notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/) · [Project guide](./jinnah_sports_complex/README.md) |
 
 ## Browse and preview
 
@@ -37,6 +38,7 @@
 | `body_studio/` | Independent Body Studio gym concept and source notes |
 | `power_gym_fitness_center/` | Power Gym's seven-page independent field guide and source notes |
 | `crossfit_gym/` | Span seven-chapter directory-based visitor concept |
+| `jinnah_sports_complex/` | Touchline seven-chapter civic sporting field guide |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
