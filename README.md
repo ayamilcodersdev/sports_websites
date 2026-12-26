@@ -20,6 +20,7 @@
 | Power Gym & Fitness Center | Seven-page editorial field guide for Azizabad, with visit preparation, source notes and a private interactive checklist. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/) · [Project guide](./power_gym_fitness_center/README.md) |
 | Crossfit Gym & Slimming Centre | Span, a seven-page visitor orientation guide and local-only planning notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/crossfit_gym/) · [Project guide](./crossfit_gym/README.md) |
 | Jinnah Sports Complex | Touchline: historical cricket context, city orientation, visit enquiry guide and private notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/) · [Project guide](./jinnah_sports_complex/README.md) |
+| Afzaal Cricket Club | Crease Notes: seven chapters on dated cricket records, sporting enquiries and a private matchbook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/afzaal_cricket_club/) · [Project guide](./afzaal_cricket_club/README.md) |
 
 ## Browse and preview
 
@@ -39,6 +40,7 @@
 | `power_gym_fitness_center/` | Power Gym's seven-page independent field guide and source notes |
 | `crossfit_gym/` | Span seven-chapter directory-based visitor concept |
 | `jinnah_sports_complex/` | Touchline seven-chapter civic sporting field guide |
+| `afzaal_cricket_club/` | Crease Notes seven-chapter independent cricket archive |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
