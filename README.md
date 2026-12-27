@@ -21,6 +21,7 @@
 | Crossfit Gym & Slimming Centre | Span, a seven-page visitor orientation guide and local-only planning notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/crossfit_gym/) · [Project guide](./crossfit_gym/README.md) |
 | Jinnah Sports Complex | Touchline: historical cricket context, city orientation, visit enquiry guide and private notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/) · [Project guide](./jinnah_sports_complex/README.md) |
 | Afzaal Cricket Club | Crease Notes: seven chapters on dated cricket records, sporting enquiries and a private matchbook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/afzaal_cricket_club/) · [Project guide](./afzaal_cricket_club/README.md) |
+| Sharex Cricket Club | Crease Ledger: a seven-page documented cricket reading room, spectator glossary, fictional scorecard and private notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/sharex_cricket_club/) · [Project guide](./sharex_cricket_club/README.md) |
 
 ## Browse and preview
 
@@ -41,6 +42,7 @@
 | `crossfit_gym/` | Span seven-chapter directory-based visitor concept |
 | `jinnah_sports_complex/` | Touchline seven-chapter civic sporting field guide |
 | `afzaal_cricket_club/` | Crease Notes seven-chapter independent cricket archive |
+| `sharex_cricket_club/` | Crease Ledger documentary cricket reading room, glossary and fictional scorecard |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
