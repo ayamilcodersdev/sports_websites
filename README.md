@@ -22,6 +22,7 @@
 | Jinnah Sports Complex | Touchline: historical cricket context, city orientation, visit enquiry guide and private notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/) · [Project guide](./jinnah_sports_complex/README.md) |
 | Afzaal Cricket Club | Crease Notes: seven chapters on dated cricket records, sporting enquiries and a private matchbook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/afzaal_cricket_club/) · [Project guide](./afzaal_cricket_club/README.md) |
 | Sharex Cricket Club | Crease Ledger: a seven-page documented cricket reading room, spectator glossary, fictional scorecard and private notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/sharex_cricket_club/) · [Project guide](./sharex_cricket_club/README.md) |
+| Al-Mehmood Cricket Club | Field Lines: an independent seven-page cricket record, field-position explorer and private spectator notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/al_mehmood_cricket_club/) · [Project guide](./al_mehmood_cricket_club/README.md) |
 
 ## Browse and preview
 
@@ -43,6 +44,7 @@
 | `jinnah_sports_complex/` | Touchline seven-chapter civic sporting field guide |
 | `afzaal_cricket_club/` | Crease Notes seven-chapter independent cricket archive |
 | `sharex_cricket_club/` | Crease Ledger documentary cricket reading room, glossary and fictional scorecard |
+| `al_mehmood_cricket_club/` | Field Lines independent field-position explorer and spectator notebook |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
