@@ -24,6 +24,7 @@
 | Sharex Cricket Club | Crease Ledger: a seven-page documented cricket reading room, spectator glossary, fictional scorecard and private notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/sharex_cricket_club/) · [Project guide](./sharex_cricket_club/README.md) |
 | Al-Mehmood Cricket Club | Field Lines: an independent seven-page cricket record, field-position explorer and private spectator notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/al_mehmood_cricket_club/) · [Project guide](./al_mehmood_cricket_club/README.md) |
 | Crescent Cricket Club | Historical scrutiny archive and interactive fictional innings. | [Live preview](https://ayamilcodersdev.github.io/sports_websites/crescent_cricket_club/) · [Project guide](./crescent_cricket_club/README.md) |
+| Farrukh Taekwondo Academy | Independent visitor guide and private preparation checklist. | [Live preview](https://ayamilcodersdev.github.io/sports_websites/farrukh_taekwondo_academy/) · [Project guide](./farrukh_taekwondo_academy/README.md) |
 
 ## Browse and preview
 
@@ -47,6 +48,7 @@
 | `sharex_cricket_club/` | Crease Ledger documentary cricket reading room, glossary and fictional scorecard |
 | `al_mehmood_cricket_club/` | Field Lines independent field-position explorer and spectator notebook |
 | `crescent_cricket_club/` | Over by Over cricket archive and innings player |
+| `farrukh_taekwondo_academy/` | Form / Field independent sports visitor guide |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
