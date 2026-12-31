@@ -60,3 +60,7 @@ Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/92312759
 ### Leo Fitness Club
 
 [Live concept](https://ayamilcodersdev.github.io/sports_websites/leo_fitness_club/) · [Project guide](./leo_fitness_club/README.md). Seven independent pages covering first-visit planning, access, a personal planning notebook, questions, public contact and corroborated sources. No official affiliation.
+
+### ZHB Fitness Gym
+
+[Live concept](https://ayamilcodersdev.github.io/sports_websites/zhb_fitness_gym/) · [Project guide](./zhb_fitness_gym/README.md). Rhythm: seven-page independent visitor field guide, directory orientation, movement vocabulary, questions and a private checklist. No official affiliation.
