@@ -1,0 +1,92 @@
+{
+  "repository": "sports_websites",
+  "category": "Sports & Fitness",
+  "count": 14,
+  "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
+  "projects": [
+    {
+      "name": "Rehmani Power Gym",
+      "folder": "rehmani_power_gym",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/rehmani_power_gym/",
+      "description": "Find the gym on Zor Kot Road and plan a first visit with a training guide and contact details."
+    },
+    {
+      "name": "Leo Fitness Club",
+      "folder": "leo_fitness_club",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/leo_fitness_club/",
+      "description": "Explore training options and make a plan for your first session."
+    },
+    {
+      "name": "Body Studio",
+      "folder": "body_studio",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/body_studio/",
+      "description": "A first-visit guide helps people plan a workout in Sadiqabad."
+    },
+    {
+      "name": "Al Noor Gym",
+      "folder": "al_noor_gym",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/al_noor_gym/",
+      "description": "A movement journal for planning a first visit and observing shared training spaces."
+    },
+    {
+      "name": "Body Holics Fitness Club",
+      "folder": "body_holics_fitness_club",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/body_holics_fitness_club/",
+      "description": "A movement manual for preparing a first visit and keeping a training journal."
+    },
+    {
+      "name": "Power Gym & Fitness Center",
+      "folder": "power_gym_fitness_center",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/power_gym_fitness_center/",
+      "description": "An editorial Azizabad field guide with first-visit planning, a private checklist and source notes."
+    },
+    {
+      "name": "Crossfit Gym & Slimming Centre",
+      "folder": "crossfit_gym",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/crossfit_gym/",
+      "description": "Span: an editorial Haq Town visitor guide with location, directory notes and a private planning notebook."
+    },
+    {
+      "name": "Jinnah Sports Complex",
+      "folder": "jinnah_sports_complex",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/jinnah_sports_complex/",
+      "description": "Touchline: an independent civic sporting field guide, with verified venue context and visit planning."
+    },
+    {
+      "name": "Afzaal Cricket Club",
+      "folder": "afzaal_cricket_club",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/afzaal_cricket_club/",
+      "description": "Crease Notes: an independent documentary cricket archive, sporting enquiry guide and private Matchbook."
+    },
+    {
+      "name": "Sharex Cricket Club",
+      "folder": "sharex_cricket_club",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/sharex_cricket_club/",
+      "description": "Crease Ledger: an independent documentary cricket reading room, spectator glossary, fictional scorecard and private notebook."
+    },
+    {
+      "name": "Al-Mehmood Cricket Club",
+      "folder": "al_mehmood_cricket_club",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/al_mehmood_cricket_club/",
+      "description": "Field Lines: an independent seven-page cricket record, field-position explorer and private spectator notebook."
+    },
+    {
+      "name": "Crescent Cricket Club",
+      "folder": "crescent_cricket_club",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/crescent_cricket_club/",
+      "description": "Over by Over: an independent cricket archive reading room and interactive fictional innings timeline."
+    },
+    {
+      "name": "Farrukh Taekwondo Academy",
+      "folder": "farrukh_taekwondo_academy",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/farrukh_taekwondo_academy/",
+      "description": "Form / Field: an independent sporting-space visit guide and private readiness checklist."
+    },
+    {
+      "name": "ZHB Fitness Gym",
+      "folder": "zhb_fitness_gym",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/zhb_fitness_gym/",
+      "description": "Rhythm: seven editorial chapters on directory orientation, first visits, movement vocabulary, questions and a private browser-only checklist."
+    }
+  ]
+}
