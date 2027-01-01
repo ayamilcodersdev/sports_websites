@@ -1,7 +1,7 @@
 {
   "repository": "sports_websites",
   "category": "Sports & Fitness",
-  "count": 14,
+  "count": 15,
   "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
   "projects": [
     {
@@ -87,6 +87,12 @@
       "folder": "zhb_fitness_gym",
       "preview": "https://ayamilcodersdev.github.io/sports_websites/zhb_fitness_gym/",
       "description": "Rhythm: seven editorial chapters on directory orientation, first visits, movement vocabulary, questions and a private browser-only checklist."
+    },
+    {
+      "name": "Body Fitness Gym",
+      "folder": "body_fitness_gym",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/body_fitness_gym/",
+      "description": "Cadence / 07: an independent seven-chapter directory orientation, first-visit decision aid, evidence notes and private readiness checklist."
     }
   ]
 }

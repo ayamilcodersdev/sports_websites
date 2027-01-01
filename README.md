@@ -64,3 +64,7 @@ Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/92312759
 ### ZHB Fitness Gym
 
 [Live concept](https://ayamilcodersdev.github.io/sports_websites/zhb_fitness_gym/) · [Project guide](./zhb_fitness_gym/README.md). Rhythm: seven-page independent visitor field guide, directory orientation, movement vocabulary, questions and a private checklist. No official affiliation.
+
+### Body Fitness Gym
+
+[Live concept](https://ayamilcodersdev.github.io/sports_websites/body_fitness_gym/) · [Project guide](./body_fitness_gym/README.md). Cadence / 07: an independent seven-chapter directory orientation, first-visit decision aid, evidence notes and private readiness checklist. No official affiliation.
