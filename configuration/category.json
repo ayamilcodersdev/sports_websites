@@ -1,7 +1,7 @@
 {
   "repository": "sports_websites",
   "category": "Sports & Fitness",
-  "count": 15,
+  "count": 16,
   "gallery": "https://ayamilcodersdev.github.io/sports_websites/",
   "projects": [
     {
@@ -93,6 +93,12 @@
       "folder": "body_fitness_gym",
       "preview": "https://ayamilcodersdev.github.io/sports_websites/body_fitness_gym/",
       "description": "Cadence / 07: an independent seven-chapter directory orientation, first-visit decision aid, evidence notes and private readiness checklist."
+    },
+    {
+      "name": "Ideal Gym",
+      "folder": "ideal_gym",
+      "preview": "https://ayamilcodersdev.github.io/sports_websites/ideal_gym/",
+      "description": "Common Ground: a seven-chapter independent training-space fieldbook with directory orientation, visit questions, and a private decision worksheet."
     }
   ]
 }

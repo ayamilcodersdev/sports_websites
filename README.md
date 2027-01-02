@@ -25,6 +25,7 @@
 | Al-Mehmood Cricket Club | Field Lines: an independent seven-page cricket record, field-position explorer and private spectator notebook. | [Open live concept](https://ayamilcodersdev.github.io/sports_websites/al_mehmood_cricket_club/) · [Project guide](./al_mehmood_cricket_club/README.md) |
 | Crescent Cricket Club | Historical scrutiny archive and interactive fictional innings. | [Live preview](https://ayamilcodersdev.github.io/sports_websites/crescent_cricket_club/) · [Project guide](./crescent_cricket_club/README.md) |
 | Farrukh Taekwondo Academy | Independent visitor guide and private preparation checklist. | [Live preview](https://ayamilcodersdev.github.io/sports_websites/farrukh_taekwondo_academy/) · [Project guide](./farrukh_taekwondo_academy/README.md) |
+| Ideal Gym | Common Ground: seven-chapter first-visit fieldbook, observation guide and private decision worksheet. | [Live preview](https://ayamilcodersdev.github.io/sports_websites/ideal_gym/) · [Project guide](./ideal_gym/README.md) |
 
 ## Browse and preview
 
